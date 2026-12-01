@@ -11,7 +11,7 @@
 let
   mkHost = (import ./mkhost.nix {
     inherit lib inputs userName hostName systemDisk diskFormat;
-  }); #mkHost is the function that generates the system using the profiles and modules we specify
+  }); # mkHost is the function that generates the system using the profiles and modules we specify
 in
 {
   # Special flake for setting up a brand-new system! Maybe there's a better way to do this, but I don't know it.
