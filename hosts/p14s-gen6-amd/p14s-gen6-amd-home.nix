@@ -45,7 +45,7 @@
     #   "services/plasma-manager-commands.desktop".mute-microphone = "Microphone Mute";
     # };
     workspace = {
-      wallpaper = ../../assets/wallpapers/AliceGameUI.titlePlayerMenu.titlePlayerMenu_I47.png
+      wallpaper = ../../assets/wallpapers/AliceGameUI.titlePlayerMenu.titlePlayerMenu_I47.png;
     };
     input = {
       touchpads = [
