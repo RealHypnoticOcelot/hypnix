@@ -105,7 +105,7 @@ in
       "ungoogled-chromium"
       "mcpelauncher"
       "electrum"
-      "eigenwallet"
+      # "eigenwallet"
       "tor-browser"
       "bisq2"
       "kget"
