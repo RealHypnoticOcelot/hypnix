@@ -44,9 +44,15 @@
     # shortcuts = {
     #   "services/plasma-manager-commands.desktop".mute-microphone = "Microphone Mute";
     # };
-    workspace = {
-      wallpaper = ../../assets/wallpapers/AliceGameUI.titlePlayerMenu.titlePlayerMenu_I47.png;
-    };
+    # Doesn't seem to work, but I'll leave it here anyway
+    # workspace = {
+    #   wallpaper = ../../assets/wallpapers/AliceGameUI.titlePlayerMenu.titlePlayerMenu_I47.png;
+    # };
+    # kscreenlocker = {
+    #   appearance = {
+    #     wallpaper = config.programs.plasma.workspace.wallpaper;
+    #   };
+    # };
     input = {
       touchpads = [
         {
