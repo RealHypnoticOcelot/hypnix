@@ -44,7 +44,6 @@ in
       "systemd-boot"
       "disko"
       "sops"
-      "stylix"
       "plasma-6"
       "plasma-login-manager"
       "plasma-manager"
