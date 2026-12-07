@@ -48,7 +48,7 @@
                   "applications:librewolf.desktop"
                   "applications:org.kde.dolphin.desktop"
                   "applications:vesktop.desktop"
-                  "applications:app.fluxer.Fluxer.desktop"
+                  "applications:app.fluxer.FluxerDesktop.desktop"
                 ];
               };
             };

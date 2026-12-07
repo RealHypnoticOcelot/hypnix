@@ -584,4 +584,9 @@
       ../apps/openlinkhub/home-manager.nix
     ];
   };
+  r2modman = {
+    home-manager = [
+      ../apps/r2modman/home-manager.nix
+    ];
+  };
 }
