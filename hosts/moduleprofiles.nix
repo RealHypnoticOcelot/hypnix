@@ -589,4 +589,9 @@
       ../apps/r2modman/home-manager.nix
     ];
   };
+  itch = {
+    home-manager = [
+      ../apps/itch/home-manager.nix
+    ];
+  };
 }
