@@ -585,8 +585,8 @@
     ];
   };
   r2modman = {
-    system = [
-      ../apps/r2modman
+    home-manager = [
+      ../apps/r2modman/home-manager.nix
     ];
   };
   itch = {
