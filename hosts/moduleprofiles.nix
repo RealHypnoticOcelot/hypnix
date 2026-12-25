@@ -594,4 +594,12 @@
       ../apps/itch/home-manager.nix
     ];
   };
+  omnircm = {
+    system = [
+      ../apps/omnircm
+    ];
+    home-manager = [
+      ../apps/omnircm/home-manager.nix
+    ];
+  };
 }

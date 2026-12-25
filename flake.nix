@@ -53,6 +53,10 @@
       url = "github:RealHypnoticOcelot/upr-fvx-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    omnircm = {
+      url = "github:RealHypnoticOcelot/omnircm-flake";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = { self, nixpkgs, ... } @ inputs:
