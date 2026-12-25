@@ -425,11 +425,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798168065,
-        "narHash": "sha256-A9b9ywitiRP9itXOeQybqCwG5PF6aOMoqhRwLGP8hxY=",
+        "lastModified": 1798168698,
+        "narHash": "sha256-rTm/RgO6FiV6liDn4Q5BNQd0FDSI9pAs/Ofxtvc0OuU=",
         "owner": "RealHypnoticOcelot",
         "repo": "omnircm-flake",
-        "rev": "fdd951d55c9b8af93dbf24e72dfe456024d64553",
+        "rev": "72da668182d181701a8e2625bc4606c22270be88",
         "type": "github"
       },
       "original": {
